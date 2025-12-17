@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Tech Expo</title>
+</head>
+<body>
+<header>
+<h1>Campus Tech Expo 2025</h1>
+<p>
+Welcome to the annual showcase of student innovationrobotics, cybersecurity,
+IoT prototypes, and research demos under one roof.
+</p>
+<nav aria-label="Primary navigation">
+<a href="#highlights">Highlights</a> |
+<a href="#schedule">Schedule</a> |
+<a href="#zones">Expo Zones</a> |
+<a href="#gallery">Gallery</a> |
+<a href="#guidelines">Guidelines</a> |
+<a href="#contact">Contact</a>
+</nav>
+<hr>
+</header>
+<main>
+<section id="highlights">
+<h2>Highlights</h2>
+<article>
+<h3>Keynote</h3>
+<p>
+
+Opening address begins at
+<time datetime="2025-12-20T10:00">10:00 AM</time>
+in the main auditorium. Seating is on a first-come basis.
+</p>
+<p>
+The theme this year focuses on <strong>secure systems</strong>,
+<em>responsible AI</em>, and <mark>hands-on prototypes</mark>. Selected demos
+include H<sub>2</sub> sensor calibration and latency analysis
+for edge devices (x<sup>2</sup> scaling model).
+</p>
+<blockquote>
+<p>
+A good demo is not only about results; it is about explaining choices,
+trade-offs, and constraints.
+</p>
+</blockquote>
+</article>
+<aside>
+<h3>Quick Info</h3>
+<ul>
+<li><strong>Date:</strong> <time datetime="2025-12-20">20 December 2025</time></li>
+<li><strong>Venue:</strong> Innovation Block</li>
+<li><strong>Entry:</strong> Free with campus ID</li>
+</ul>
+</aside>
+</section>
+<section id="schedule">
+<h2>Schedule</h2>
+<article>
+<h3>Day Plan</h3>
+<table>
+
+<caption>Programme Schedule</caption>
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th scope="col">Time</th>
+<th scope="col">Track</th>
+<th scope="col">Session</th>
+<th scope="col">Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">10:0010:30</th>
+<td>General</td>
+<td>Opening Keynote</td>
+<td>Auditorium</td>
+</tr>
+<tr>
+<th scope="row">10:4512:15</th>
+<td>Demo</td>
+<td>Project Walkthroughs</td>
+<td>Expo Hall</td>
+</tr>
+<tr>
+<th scope="row">12:1513:00</th>
+<td>General</td>
+<td>Networking Break</td>
+<td>Food Court</td>
+</tr>
+
+<tr>
+<th scope="row">13:0014:30</th>
+<td>Research</td>
+<td>Poster Presentations</td>
+<td>Gallery Wing</td>
+</tr>
+<tr>
+<th scope="row">14:4516:00</th>
+<td>Security</td>
+<td>CTF Showcase</td>
+<td>Lab 3</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td colspan="4">
+Tip: For smooth entry, arrive early. &nbsp; Help desk opens from 9:30 AM.
+</td>
+</tr>
+</tfoot>
+</table>
+<p>
+A reminder about symbols used on posters:
+&lt;prototype&gt; and &amp; are often written in code blocks for clarity.
+Common marks: &copy; &reg; &trade;.
+</p>
+</article>
+</section>
+<section id="zones">
+<h2>Expo Zones</h2>
+<article>
+<h3>Interactive Map</h3>
+<p>
+
+<a href="#booths">Booths</a>,
+<a href="#talks">Talks</a>,
+<a href="#helpdesk">Help Desk</a>.
+</p>
+<figure>
+<img
+src="data:image/svg+xml;utf8,
+<svg xmlns=’http://www.w3.org/2000/svg’ width=’700’ height=’200’>
+<rect x=’0’ y=’0’ width=’700’ height=’200’ fill=’white’/>
+<rect x=’0’ y=’0’ width=’233’ height=’200’ fill=’lightgray’/>
+<rect x=’233’ y=’0’ width=’234’ height=’200’ fill=’gainsboro’/>
+<rect x=’467’ y=’0’ width=’233’ height=’200’ fill=’lightgray’/>
+<text x=’70’ y=’110’ font-size=’24’>BOOTHs</text>
+<text x=’305’ y=’110’ font-size=’24’>TALKS</text>
+<text x=’520’ y=’110’ font-size=’24’>HELP</text>
+</svg>"
+alt="Expo layout with three zones: Booths, Talks, and Help Desk"
+usemap="#expoZones"
+width="700"
+height="200">
+<figcaption>
+Tap or click a zone to view details.
+</figcaption>
+</figure>
+<map name="expoZones">
+<area shape="rect" coords="0,0,233,200" href="#booths" alt="Go to Booths">
+<area shape="rect" coords="233,0,467,200" href="#talks" alt="Go to Talks">
+<area shape="rect" coords="467,0,700,200" href="#helpdesk" alt="Go to Help Desk">
+</map>
+</article>
+<section id="booths">
+<h3>Booths</h3>
+5 Dr. Mohamed Yousuff (AP/CI/SCOPE, VIT)
+1 EXPERIMENT THE USE OF HTML ELEMENTS
+<article>
+<h4>Booth A IoT Smart Lab</h4>
+<p>
+Prototypes demonstrate sensor fusion, gateway routing, and device telemetry summaries.Badge label format: <code>TEAM-01</code>.
+</p>
+<p>
+Interaction keys: press <kbd>Enter</kbd> to confirm; sample output shown as
+<samp>Connection established</samp>. Variable used in posters:
+<var>n</var> = number of test runs.
+</p>
+</article>
+<article>
+<h4>Booth B Cybersecurity Corner</h4>
+<p>
+Topics include integrity checks, signature verification, and
+secure transport patterns.
+A quick sample log:
+</p>
+<pre><code>hash(input) -&gt; digest
+verify(signature, digest) -&gt; valid</code></pre>
+</article>
+<aside>
+<h4>Recommended Route</h4>
+<ol>
+<li>Start with IoT demos</li>
+<li>Move to security showcases</li>
+<li>Finish at poster presentations</li>
+</ol>
+</aside>
+</section>
+<section id="talks">
+<h3>Talks</h3>
+
+<article>
+<h4>Session 1 Practical AI Demos</h4>
+<p>
+Begins at <time datetime="2025-12-20T13:00">1:00 PM</time>.
+Speakers focus on deployment constraints and evaluation clarity.
+</p>
+<p>
+Quote used in slides: <q>Explain the choice, not just the chart.</q>
+</p>
+</article>
+<article>
+<h4>Session 2 Clean Documentation</h4>
+<p>
+Posters use definitions:
+<abbr title="Quality of Service">QoS</abbr> and
+<abbr title="End-to-End">E2E</abbr>.
+Reference texts are cited as <cite>Department Expo Handbook</cite>.
+</p>
+</article>
+</section>
+<section id="helpdesk">
+<h3>Help Desk</h3>
+<article>
+<h4>Registration & Support</h4>
+<p>
+For quick assistance, visit the desk or send an email.
+Common questions and answers:
+</p>
+<dl>
+<dt>Where to get badges?</dt>
+<dd>At the Help Desk counter near the entrance.</dd>
+<dt>Where is the poster wing?</dt>
+<dd>Follow signs to the Gallery Wing.</dd>
+<dt>Is photography allowed?</dt>
+7 Dr. Mohamed Yousuff (AP/CI/SCOPE, VIT)
+1 EXPERIMENT THE USE OF HTML ELEMENTS
+<dd>Yes, unless a booth displays No Photos.</dd>
+</dl>
+<p>
+Status display:
+<output>Desk status: Open</output>
+</p>
+</article>
+<aside>
+<h4>Visitor Note</h4>
+<p>
+Please avoid blocking demo paths and maintain queue order. Aisle width is limited.
+</p>
+</aside>
+</section>
+</section>
+<section id="gallery">
+<h2>Gallery</h2>
+<article>
+<h3>Moments from Previous Expos</h3>
+<figure>
+<img
+src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAQAAAC1+
+jfqAAAAkElEQVR42mNgwA8YGBgY/kMDA8M/AwMDw38GxjEwMDD8Z2BgYPgPxAwMDAz/AxGJkZGB4T8DA8P/
+BwYGhv+MjAwMDH8YGBgY/hMTEzP8Z2BgYPgPxAwMDAz/AxGJkZGB4T8DAwMAAMJkL7Z+Hn
+4AAAAASUVORK5CYII="
+alt="Gallery camera icon">
+<figcaption>
+Gallery overview:
+</figcaption>
+</figure>
+<img src="C:\Users\batch1\Pictures\Screenshots\Screenshot 2025-12-17 084202.png" alt="Robotics booth photo
+(add file to display)">
+<img src="C:\Users\batch1\Pictures\Screenshots\Screenshot 2025-12-17 084220.png"" alt="Poster presentation photo
+(add file to display)">
+</article>
+</section>
+<section id="guidelines">
+<h2>Guidelines</h2>
+<article>
+<h3>For Presenters</h3>
+<ul>
+<li>Keep the title readable and the problem statement precise.</li>
+<li>Define variables clearly, for example: <var>t</var> for time,
+<var>k</var> for key size.</li>
+<li>Use short code blocks when showing commands or formats.</li>
+</ul>
+<h3>For Visitors</h3>
+<p>
+Respect booth instructions and safety notes. Some demonstrations use
+delicate hardware. If a sign says <strong>Do Not Touch</strong>,
+it should be treated as final.
+</p>
+<pre><code>Example badge format:
+NAME: &lt;Student Name&gt;
+ID: &lt;Campus ID&gt;
+TEAM: TEAM-XX</code></pre>
+</article>
+<aside>
+<h3>Notice</h3>
+
+<p>
+Any material shown may include protected logos and marks: &copy; &reg; &trade;.
+</p>
+</aside>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<article>
+<h3>Reach the Organizing Team</h3>
+<p>
+Email: <a href="mailto:expo@campus.edu">expo@campus.edu</a><br>
+Phone: <a href="tel:+911234567890">+91 12345 67890</a>
+</p>
+<p>
+Venue address symbols: Block A &amp; Block B are connected via the main corridor.
+</p>
+</article>
+</section>
+</main>
+<footer>
+<hr>
+<p>
+Campus Tech Expo Committee &copy; 2025
+</p>
+<p>
+<a href="#highlights">Back to top</a>
+</p>
+</footer>
+</body>
+</html>
+<p>
+-This Webpage Was Developed By Swarnim Pratap
+<p>
